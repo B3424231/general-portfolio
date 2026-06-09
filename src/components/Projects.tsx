@@ -17,35 +17,35 @@ const Projects = () => {
       id: 1,
       title: 'Interactive Quiz App',
       description: 'A dynamic quiz application with real-time scoring and responsive design.',
-      image: '/images/projects/02_interactive_quiz_app.png',
+      image: `${import.meta.env.BASE_URL}images/projects/02_interactive_quiz_app.png`,
       tag: 'WEB APP'
     },
     {
       id: 2,
       title: 'Weather Dashboard',
       description: 'Real-time weather tracking dashboard featuring interactive maps and forecasts.',
-      image: '/images/projects/03_weather_dashboard.png',
+      image: `${import.meta.env.BASE_URL}images/projects/03_weather_dashboard.png`,
       tag: 'DATA VIS'
     },
     {
       id: 3,
       title: 'Expense Tracker',
       description: 'Personal finance management tool to track daily expenses and visualize spending habits.',
-      image: '/images/projects/04_expense_tracker.png',
+      image: `${import.meta.env.BASE_URL}images/projects/04_expense_tracker.png`,
       tag: 'FINANCE'
     },
     {
       id: 4,
       title: 'Recipe Finder',
       description: 'A web application to discover, save, and organize culinary recipes using external APIs.',
-      image: '/images/projects/05_recipe_finder.png',
+      image: `${import.meta.env.BASE_URL}images/projects/05_recipe_finder.png`,
       tag: 'WEB APP'
     },
     {
       id: 5,
       title: 'Task Management Board',
       description: 'A Kanban-style productivity tool for managing projects and team tasks.',
-      image: '/images/projects/06_task_management_board.png',
+      image: `${import.meta.env.BASE_URL}images/projects/06_task_management_board.png`,
       tag: 'PRODUCTIVITY'
     }
   ];

@@ -35,7 +35,7 @@ const Hero = () => {
         </div>
         <div className="hero-image-wrapper">
           <div className="hero-circle-bg"></div>
-          <img src="/images/portfolio/Arthur%20General.png" alt="Arthur General Portrait" className="hero-image" />
+          <img src={`${import.meta.env.BASE_URL}images/portfolio/Arthur%20General.png`} alt="Arthur General Portrait" className="hero-image" />
         </div>
       </div>
     </section>

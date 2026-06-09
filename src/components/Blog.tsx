@@ -7,21 +7,21 @@ const Blog = () => {
       title: 'Building for Performance: Core Web Vitals Best Practices',
       date: 'MAY 20, 2024',
       readTime: '5 MIN READ',
-      image: '/images/projects/02_interactive_quiz_app.png'
+      image: `${import.meta.env.BASE_URL}images/projects/02_interactive_quiz_app.png`
     },
     {
       id: 2,
       title: 'The Developer\'s Guide to Clean CSS Architecture',
       date: 'MAY 10, 2024',
       readTime: '6 MIN READ',
-      image: '/images/projects/04_expense_tracker.png'
+      image: `${import.meta.env.BASE_URL}images/projects/04_expense_tracker.png`
     },
     {
       id: 3,
       title: 'Design Systems That Scale: Lessons Learned',
       date: 'APR 28, 2024',
       readTime: '4 MIN READ',
-      image: '/images/projects/06_task_management_board.png'
+      image: `${import.meta.env.BASE_URL}images/projects/06_task_management_board.png`
     }
   ];
 
@@ -83,7 +83,7 @@ const Blog = () => {
               </ul>
             </div>
             <div className="contact-image-wrapper">
-              <img src="/images/blog_abstract.png" alt="Abstract Architecture" className="contact-image" />
+              <img src={`${import.meta.env.BASE_URL}images/blog_abstract.png`} alt="Abstract Architecture" className="contact-image" />
             </div>
           </div>
         </div>
