@@ -1,0 +1,65 @@
+:root {
+  --bg-dark: #0a0a0a;
+  --bg-light: #ffffff;
+  --bg-off-white: #f9f9f9;
+  
+  --text-light: #ffffff;
+  --text-dark: #1a1a1a;
+  --text-muted: #888888;
+  --text-muted-dark: #666666;
+  
+  --border-light: rgba(255, 255, 255, 0.1);
+  --border-dark: rgba(0, 0, 0, 0.1);
+  
+  --accent: #ffffff;
+  
+  --font-family: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-family);
+  border: none;
+  background: none;
+  transition: all 0.3s ease;
+}
+
+.section-padding {
+  padding: 100px 5%;
+}
+
+.section-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 5%;
+  }
+}
